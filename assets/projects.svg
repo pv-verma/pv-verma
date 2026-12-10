@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
+<defs>
+<radialGradient id="g1" cx="12%" cy="0%" r="55%"><stop offset="0" stop-color="#0c8a1c" stop-opacity=".5"/><stop offset="1" stop-color="#0c8a1c" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="55%" cy="100%" r="40%"><stop offset="0" stop-color="#6b6a00" stop-opacity=".75"/><stop offset="1" stop-color="#6b6a00" stop-opacity="0"/></radialGradient>
+<radialGradient id="g3" cx="100%" cy="85%" r="35%"><stop offset="0" stop-color="#1a1a8a" stop-opacity=".6"/><stop offset="1" stop-color="#1a1a8a" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1000" height="430" rx="22"/></clipPath>
+</defs>
+<style>.b{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}</style>
+<g clip-path="url(#c)"><rect width="1000" height="430" fill="#050a06"/>
+<rect width="1000" height="430" fill="url(#g1)"/></g>
+<rect x=".5" y=".5" width="999" height="429" rx="22" fill="none" stroke="#14802f" stroke-width="1.2"/>
+<text x="40" y="52" font-size="13" font-weight="800" letter-spacing="3" fill="#22c55e">PROJECTS.LIST</text><text x="200" y="52" font-size="12" fill="#2f8f55">./projects.sh --all</text><text x="960" y="52" text-anchor="end" font-size="12" fill="#2f8f55">4 pinned</text><line x1="40" y1="66" x2="960" y2="66" stroke="#0e6a22"/><rect x="40.0" y="86" width="448.0" height="146" rx="12" fill="#02080470" stroke="#14802f"/>
+<line x1="40.0" y1="116" x2="488.0" y2="116" stroke="#14802f"/>
+<text x="56.0" y="106" font-size="11" fill="#2f8f55">• pv-portfolio</text><circle cx="472.0" cy="101" r="4" fill="#1f7a3a"/>
+<text x="58.0" y="146" font-size="16" font-weight="800" fill="#4ade80">pv-portfolio</text>
+<text x="58.0" y="168" font-size="11" fill="#3fa066">A gamified, RPG-style portfolio -</text><text x="58.0" y="184" font-size="11" fill="#3fa066">level up as you scroll.</text>
+<rect x="58.0" y="194" width="52" height="22" rx="11" fill="#04120a" stroke="#14802f"/><text x="68.0" y="209" font-size="10" font-weight="700" fill="#22c55e">HTML</text>
+<text x="124.0" y="209" font-size="11" fill="#e44d26">★ 0</text>
+<circle cx="426.0" cy="174" r="34" fill="none" stroke="#e44d26" stroke-width="8"/><text x="426.0" y="178" text-anchor="middle" font-size="11" fill="#4ade80">100%</text><rect x="512.0" y="86" width="448.0" height="146" rx="12" fill="#02080470" stroke="#14802f"/>
+<line x1="512.0" y1="116" x2="960.0" y2="116" stroke="#14802f"/>
+<text x="528.0" y="106" font-size="11" fill="#2f8f55">• keystroke</text><circle cx="944.0" cy="101" r="4" fill="#1f7a3a"/>
+<text x="530.0" y="146" font-size="16" font-weight="800" fill="#4ade80">keystroke</text>
+<text x="530.0" y="168" font-size="11" fill="#3fa066">A focused typing trainer with timed</text><text x="530.0" y="184" font-size="11" fill="#3fa066">tests, progressive lessons.</text>
+<rect x="530.0" y="194" width="52" height="22" rx="11" fill="#04120a" stroke="#14802f"/><text x="540.0" y="209" font-size="10" font-weight="700" fill="#22c55e">HTML</text>
+<text x="596.0" y="209" font-size="11" fill="#e44d26">★ 0</text>
+<circle cx="898.0" cy="174" r="34" fill="none" stroke="#e44d26" stroke-width="8"/><text x="898.0" y="178" text-anchor="middle" font-size="11" fill="#4ade80">100%</text><rect x="40.0" y="248" width="448.0" height="146" rx="12" fill="#02080470" stroke="#14802f"/>
+<line x1="40.0" y1="278" x2="488.0" y2="278" stroke="#14802f"/>
+<text x="56.0" y="268" font-size="11" fill="#2f8f55">• github-repo-health-analyzer</text><circle cx="472.0" cy="263" r="4" fill="#1f7a3a"/>
+<text x="58.0" y="308" font-size="16" font-weight="800" fill="#4ade80">github-repo-health-analyzer</text>
+<text x="58.0" y="330" font-size="11" fill="#3fa066">A Python command-line tool that gives</text><text x="58.0" y="346" font-size="11" fill="#3fa066">a quick, readable repo health overview.</text>
+<rect x="58.0" y="356" width="68" height="22" rx="11" fill="#04120a" stroke="#14802f"/><text x="68.0" y="371" font-size="10" font-weight="700" fill="#22c55e">Python</text>
+<text x="140.0" y="371" font-size="11" fill="#3776ab">★ 0</text>
+<circle cx="426.0" cy="336" r="34" fill="none" stroke="#3776ab" stroke-width="8"/><text x="426.0" y="340" text-anchor="middle" font-size="11" fill="#4ade80">100%</text><rect x="512.0" y="248" width="448.0" height="146" rx="12" fill="#02080470" stroke="#14802f"/>
+<line x1="512.0" y1="278" x2="960.0" y2="278" stroke="#14802f"/>
+<text x="528.0" y="268" font-size="11" fill="#2f8f55">• password-generator</text><circle cx="944.0" cy="263" r="4" fill="#1f7a3a"/>
+<text x="530.0" y="308" font-size="16" font-weight="800" fill="#4ade80">password-generator</text>
+<text x="530.0" y="330" font-size="11" fill="#3fa066">A command-line Python tool that</text><text x="530.0" y="346" font-size="11" fill="#3fa066">generates strong, custom passwords.</text>
+<rect x="530.0" y="356" width="68" height="22" rx="11" fill="#04120a" stroke="#14802f"/><text x="540.0" y="371" font-size="10" font-weight="700" fill="#22c55e">Python</text>
+<text x="612.0" y="371" font-size="11" fill="#3776ab">★ 0</text>
+<circle cx="898.0" cy="336" r="34" fill="none" stroke="#3776ab" stroke-width="8"/><text x="898.0" y="340" text-anchor="middle" font-size="11" fill="#4ade80">100%</text>
+
+</svg>
