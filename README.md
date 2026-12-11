@@ -20,6 +20,10 @@
 
 <br/><br/>
 
+<img src="assets/contributions.svg" width="100%" alt="Contribution Activity" />
+
+<br/>
+
 <!-- Contribution streak (live) -->
 <img src="https://streak-stats.demolab.com?user=pv-verma&theme=dark&background=050a06&border=14802f&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&sideLabels=4ade80&currStreakNum=4ade80&sideNums=4ade80&dates=2f8f55" width="495" alt="GitHub contribution streak" />
 
